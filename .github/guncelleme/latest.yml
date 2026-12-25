@@ -1,0 +1,8 @@
+version: 1.2.2
+files:
+  - url: https://github.com/KeremMe/Yelken/releases/download/v1.2.2/Yelken-Kurulum.exe
+    sha512: S+wEKZaKj6qPolUrdf1XSeU6mRfNr2seJjW/MtemIlpl54t7SkXZHMFnK094Qh9fwL5Ag1EvwZ+wjzRsVrIQrg==
+    size: 103575720
+path: https://github.com/KeremMe/Yelken/releases/download/v1.2.2/Yelken-Kurulum.exe
+sha512: S+wEKZaKj6qPolUrdf1XSeU6mRfNr2seJjW/MtemIlpl54t7SkXZHMFnK094Qh9fwL5Ag1EvwZ+wjzRsVrIQrg==
+releaseDate: '2026-12-25T15:26:35Z'
